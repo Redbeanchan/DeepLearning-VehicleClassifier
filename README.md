@@ -162,7 +162,7 @@ Transfer learning wins on accuracy and generalization by leveraging ImageNet fea
 
 ## ▶️ How to Run
 
-1) Download `dataset_transport` from Brightspace.  
+1) Download `dataset_transport` from Brightspace/This GitHub Repo.  
 2) Open `230648A_Project.ipynb` (Colab or Jupyter).  
 3) Update the dataset path in the notebook (example):
 ```python
@@ -179,18 +179,11 @@ val_dir   = os.path.join(directory_path, "test")
 ```text
 .
 ├─ 230648A_Project.ipynb
+├─ dataset_transport.zip
 └─ README.md
+
 ```
 
-> If you add images for the README, place them in:
-```text
-assets/
-├─ data.png
-├─ cnn_accuracy_loss.png
-└─ tl_accuracy_loss.png
-```
-
----
 
 ## 👤 Author
 **Alex (230648A)**  
